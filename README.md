@@ -1,4 +1,4 @@
-# fish-bash-fallback
+# fishBashBosh
 
 Zero-dependency, Fisher-compatible interactive Bash fallback plugin for Fish Shell.
 
