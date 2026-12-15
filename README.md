@@ -7,6 +7,9 @@ Zero-dependency and Interactive Bash fallback fisher plugin for Fish Shell.
 
 When you paste or type a Bash snippet into an interactive Fish session (such as `for ...; do ...; done`, `[[ ... ]]`, `declare`, `<<<`, `unset VAR`, or `source script.sh`), `fishBashBosh` detects it and offers an interactive 3-option prompt to run it in Bash with full environment and working directory synchronization back to Fish.
 
+## Screenshots
+<img src="./example.png" />
+
 ## Features
 
 - **Zero external dependencies**: Pure Fish + Bash (`env -0` + `string split0` diffing). No Python or `edc/bass` required (optional `FBF_USE_BASS=true` delegation supported).
@@ -28,7 +31,7 @@ When you paste or type a Bash snippet into an interactive Fish session (such as 
 fisher install Reend21/fishBashBosh
 ```
 
-### System-wide (Linux distribution packaging)
+### System-wide
 
 Copy `conf.d/bash_fallback.fish` to `/usr/share/fish/vendor_conf.d/` and `functions/*.fish` to `/usr/share/fish/vendor_functions.d/`:
 
