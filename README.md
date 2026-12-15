@@ -3,9 +3,9 @@
   <h1 align="center">fishBashBosh</h1>
 </p>
 
-Zero-dependency, Fisher-compatible interactive Bash fallback plugin for Fish Shell.
+Zero-dependency and Interactive Bash fallback fisher plugin for Fish Shell.
 
-When you paste or type a Bash snippet into an interactive Fish session (such as `for ...; do ...; done`, `[[ ... ]]`, `declare`, `<<<`, `unset VAR`, or `source script.sh`), `fish-bash-fallback` detects it and offers an interactive 3-option prompt to run it in Bash with full environment and working directory synchronization back to Fish.
+When you paste or type a Bash snippet into an interactive Fish session (such as `for ...; do ...; done`, `[[ ... ]]`, `declare`, `<<<`, `unset VAR`, or `source script.sh`), `fishBashBosh` detects it and offers an interactive 3-option prompt to run it in Bash with full environment and working directory synchronization back to Fish.
 
 ## Features
 
@@ -25,7 +25,7 @@ When you paste or type a Bash snippet into an interactive Fish session (such as 
 ### Using [Fisher](https://github.com/jorgebucaran/fisher)
 
 ```fish
-fisher install <owner>/fish-bash-fallback
+fisher install Reend21/fishBashBosh
 ```
 
 ### System-wide (Linux distribution packaging)
