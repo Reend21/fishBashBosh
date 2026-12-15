@@ -1,4 +1,7 @@
-# fishBashBosh
+<p align="center">
+  <img width="256" height="256" src="fishbashbosh.png" />
+  <h1 align="center">fishBashBosh</h1>
+</p>
 
 Zero-dependency, Fisher-compatible interactive Bash fallback plugin for Fish Shell.
 
