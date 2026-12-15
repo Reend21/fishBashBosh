@@ -16,10 +16,10 @@ function __fbf_prompt_user --description 'Interactive 3-option prompt for Bash f
         return $rc
     end
 
-    echo 'Hmm, bu betik "BASH" ortamında çalıştırılmak üzere yazılmış gibi.. BASH'\''e geçilsin mi?'
-    echo '  [1] Evet, bu komudu bash te çalıştır (Her zaman bunu otomatik yapmak için [A])'
-    echo '  [2] Beni bash oturumuna sok (son çalıştırılan betik kopyalanmış halde)'
-    echo '  [3] Hayır, boşver (betiği veya eklentiyi çalıştırmadan çık)'
+    echo 'Looks like this script that you just executed is has to run on a bash session. What you would like to do?'
+    echo '  [1] Yeah, execute that script in bash session. Press [A] to automatically do that.)'
+    echo '  [2] Open a bash session for me and copy the script that i executed.)'
+    echo '  [3] Nah, nevermind.'
 
     set -l choice ""
     read -n 1 -P 'Seçiminiz [1/A/2/3] (Varsayılan: 1): ' choice
