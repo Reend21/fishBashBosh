@@ -17,12 +17,12 @@ function __fbf_prompt_user --description 'Interactive 3-option prompt for Bash f
     end
 
     echo 'Looks like this script that you just executed is has to run on a bash session. What you would like to do?'
-    echo '  [1] Yeah, execute that script in bash session. Press [A] to automatically do that.)'
-    echo '  [2] Open a bash session for me and copy the script that i executed.)'
-    echo '  [3] Nah, nevermind.'
+    echo '  >1< Yeah, execute that script in bash session. Press [A] to automatically do that.)'
+    echo '  >2< Open a bash session for me and copy the script that i executed.)'
+    echo '  >2< Nah, nevermind.'
 
     set -l choice ""
-    read -n 1 -P 'Seçiminiz [1/A/2/3] (Varsayılan: 1): ' choice
+    read -n 1 -P 'your choice honor: [1/A/2/3] (default is option 1): ' choice
     set -l read_status $status
     echo ""
 
