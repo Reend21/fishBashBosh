@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="256" height="256" src="fishbashbosh.png" />
+  <img width="256" height="256" src="./fishbasbosh.png" />
   <h1 align="center">fishBashBosh</h1>
 </p>
 
